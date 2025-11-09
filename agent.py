@@ -18,7 +18,7 @@ GLOBAL_GAME = Game()
 LAST_POSTED_STATE = {}
 game_lock = Lock()
 
-PARTICIPANT = "MyParticipant"
+PARTICIPANT = "JENC"
 AGENT_NAME = "Giannis"
 
 # Game board dimensions
